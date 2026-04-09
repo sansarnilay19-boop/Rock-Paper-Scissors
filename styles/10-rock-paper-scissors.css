@@ -1,0 +1,48 @@
+body{
+      background-color: rgb(25,25,25);
+      color: white;
+      font-family:'Times New Roman', Times,serif;
+    }
+    .title-rps{
+      font-size: 40px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .rock-rps, .paper-rps ,.scissors-rps{
+      border-color: white;
+      background-color: rgb(25,25,25);
+      width: 120px;
+      height: 120px;
+      border-radius: 60px;
+      cursor: pointer;
+      margin: 4px 10px;
+    }
+
+    .move-icon{
+      height: 50px;
+    }
+
+    .reset-rps{
+    
+      border-color: white;
+      background-color: blueviolet;
+      color: whitesmoke;
+      padding: 10px;
+      font-weight: bold;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+    
+    }
+
+    .result, .choice{
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .score{
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 25px;
+      margin-top: 50px;
+    }
